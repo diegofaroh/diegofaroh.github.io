@@ -32,3 +32,8 @@ body.dark { background: #101b2b; color: #f1f5f9; } .dark section { border-color:
 
 #home { background: #edf1f5; padding: 24px; }
 .dark #home { background: #20334c; }
+/* Improve text readability */
+p {
+    line-height: 1.7;
+    font-size: 17px;
+}
